@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="site-title">Portfolio นายสัญชาติ อำพันทรพัย์ (รัน) | Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .lang-btn.active {
+            background-color: #2563eb;
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-blue-600">Portfolio</h1>
+            <div class="flex items-center space-x-4 md:space-x-6">
+                <div class="hidden md:flex space-x-6 text-sm md:text-base mr-4">
+                    <a href="#about" class="hover:text-blue-500 font-medium" data-lang-key="nav-about">เกี่ยวกับ</a>
+                    <a href="#skills" class="hover:text-blue-500 font-medium" data-lang-key="nav-skills">ทักษะ</a>
+                    <a href="#projects" class="hover:text-blue-500 font-medium" data-lang-key="nav-projects">ผลงาน</a>
+                </div>
+                <!-- Language Switcher -->
+                <div class="flex bg-gray-100 rounded-lg p-1 text-xs font-bold">
+                    <button onclick="setLanguage('th')" id="btn-th" class="lang-btn px-3 py-1 rounded-md transition active">TH</button>
+                    <button onclick="setLanguage('en')" id="btn-en" class="lang-btn px-3 py-1 rounded-md transition">EN</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="about" class="pt-32 pb-20 px-4 text-center bg-gradient-to-b from-blue-50 to-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl md:text-6xl font-extrabold mb-4" data-lang-key="hero-title">สวัสดีครับ, ผมคือ <span class="text-blue-600">นาย สัญชาติ อำพันทรพัย์ (รัน)</span></h2>
+            <p class="text-lg text-gray-600 mb-8" data-lang-key="hero-subtitle">Full-Stack Developer เชี่ยวชาญการสร้างระบบ Web Application, Fintech Automation (MQL5) และ Workflow Automation</p>
+            <div class="flex justify-center gap-4">
+                <a href="#projects" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition shadow-md font-medium" data-lang-key="hero-btn-view">ดูผลงานทั้งหมด</a>
+                <!-- แก้ไขลิงก์ Resume ตรงนี้ -->
+                <a href="https://canva.link/kmppjk8lcabadaf" target="_blank" class="border border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-blue-50 transition font-medium" data-lang-key="hero-btn-resume">ดาวน์โหลด Resume</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <h3 class="text-3xl font-bold mb-12 border-b-2 border-blue-600 inline-block pb-2" data-lang-key="skills-title">ทักษะและความสามารถ</h3>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Row 1: Web Stack -->
+                <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-xl transition transform hover:-translate-y-1">
+                    <i class="fa-brands fa-html5 text-4xl text-orange-600 mb-3"></i>
+                    <p class="font-bold">HTML5 / CSS3</p>
+                </div>
+                <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-xl transition transform hover:-translate-y-1 border-b-4 border-yellow-400">
+                    <i class="fa-brands fa-js text-4xl text-yellow-400 mb-3"></i>
+                    <p class="font-bold">JavaScript</p>
+                </div>
+                <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-xl transition transform hover:-translate-y-1">
+                    <i class="fa-brands fa-php text-4xl text-indigo-600 mb-3"></i>
+                    <p class="font-bold">PHP / SQL</p>
+                </div>
+                <!-- Row 2: OS & Server -->
+                <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-xl transition transform hover:-translate-y-1 border-t-4 border-black">
+                    <i class="fa-brands fa-linux text-4xl text-gray-800 mb-3"></i>
+                    <p class="font-bold">Linux (Server)</p>
+                </div>
+                <!-- Row 3: Fintech & Automation -->
+                <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-xl transition transform hover:-translate-y-1 border-t-4 border-blue-400">
+                    <i class="fa-solid fa-code text-4xl text-blue-400 mb-3"></i>
+                    <p class="font-bold">MQL4</p>
+                </div>
+                <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-xl transition transform hover:-translate-y-1 border-t-4 border-blue-800">
+                    <i class="fa-solid fa-chart-line text-4xl text-blue-800 mb-3"></i>
+                    <p class="font-bold">MQL5</p>
+                </div>
+                <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-xl transition transform hover:-translate-y-1 border-t-4 border-orange-500">
+                    <i class="fa-solid fa-diagram-project text-4xl text-orange-500 mb-3"></i>
+                    <p class="font-bold">n8n Automation</p>
+                </div>
+                <div class="p-6 bg-white shadow-md rounded-xl hover:shadow-xl transition transform hover:-translate-y-1">
+                    <i class="fa-solid fa-microchip text-4xl text-slate-600 mb-3"></i>
+                    <p class="font-bold">Trading System</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-100 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl font-bold mb-12 text-center" data-lang-key="projects-title">ผลงานล่าสุด</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Project 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition group border-t-4 border-indigo-600">
+                    <div class="h-48 bg-indigo-600 flex items-center justify-center relative">
+                        <i class="fa-solid fa-file-invoice-dollar text-6xl text-white opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2 text-gray-800" data-lang-key="p1-name">1. ระบบบัญชี & Wealth Management</h4>
+                        <p class="text-gray-600 text-sm mb-4" data-lang-key="p1-desc">ระบบบริหารการเงิน บันทึกรายรับ-รายจ่าย สินทรัพย์ หนี้สิน พร้อมคำนวณกำไรขาดทุนและภาษี</p>
+                        <div class="flex flex-wrap gap-2 text-indigo-600 font-bold text-[10px]">
+                            <span class="bg-indigo-50 px-2 py-1 rounded border border-indigo-200 uppercase">JS Logic</span>
+                            <span class="bg-indigo-50 px-2 py-1 rounded border border-indigo-200 uppercase">Financials</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition group border-t-4 border-blue-600">
+                    <div class="h-48 bg-blue-600 flex items-center justify-center relative">
+                        <i class="fa-solid fa-map-location-dot text-5xl text-white opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2 text-gray-800" data-lang-key="p2-name">2. ระบบจัดการการขายที่ดิน</h4>
+                        <p class="text-gray-600 text-sm mb-4" data-lang-key="p2-desc">จัดการฐานข้อมูลโครงการ ราคา และสถานะการขายแบบ Real-time พร้อม Dashboard สรุปผล</p>
+                        <div class="flex flex-wrap gap-2 text-blue-600 font-bold text-[10px]">
+                            <span class="bg-blue-50 px-2 py-1 rounded border border-blue-200 uppercase">PHP / MYSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition group border-t-4 border-green-500">
+                    <div class="h-48 bg-green-500 flex items-center justify-center relative">
+                        <i class="fa-brands fa-line text-6xl text-white opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2 text-gray-800" data-lang-key="p3-name">3. LINE OA Chatbot (n8n)</h4>
+                        <p class="text-gray-600 text-sm mb-4" data-lang-key="p3-desc">บอทไลน์จัดการคำถามพบบ่อยและรับออเดอร์ เชื่อมต่อกับ n8n และ Google Sheets แบบอัตโนมัติ</p>
+                        <div class="flex flex-wrap gap-2 text-green-600 font-bold text-[10px]">
+                            <span class="bg-green-50 px-2 py-1 rounded border border-green-200 uppercase">N8N Automation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition group border-t-4 border-emerald-500">
+                    <div class="h-48 bg-emerald-500 flex items-center justify-center relative">
+                        <i class="fa-solid fa-mobile-screen-button text-5xl text-white opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2 text-gray-800" data-lang-key="p4-name">4. ระบบ POS ผ่านมือถือ</h4>
+                        <p class="text-gray-600 text-sm mb-4" data-lang-key="p4-desc">ระบบจุดขายบน Mobile Browser รองรับการตัดสต็อกสินค้าและออกบิลอย่างง่าย</p>
+                        <div class="flex flex-wrap gap-2 text-emerald-600 font-bold text-[10px]">
+                            <span class="bg-emerald-50 px-2 py-1 rounded border border-emerald-200 uppercase">HTML / CSS / JS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition group border-t-4 border-orange-500">
+                    <div class="h-48 bg-orange-500 flex items-center justify-center relative">
+                        <i class="fa-solid fa-robot text-5xl text-white opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2 text-gray-800" data-lang-key="p5-name">5. n8n AI Video Automation</h4>
+                        <p class="text-gray-600 text-sm mb-4" data-lang-key="p5-desc">สร้าง Workflow อัตโนมัติ ดึงข่าวสารมาสร้างสคริปต์ AI และโพสต์คลิปลง Social Media</p>
+                        <div class="flex flex-wrap gap-2 text-orange-600 font-bold text-[10px]">
+                            <span class="bg-orange-50 px-2 py-1 rounded border border-orange-200 uppercase">Workflow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition group border-t-4 border-purple-500">
+                    <div class="h-48 bg-purple-500 flex items-center justify-center relative">
+                        <i class="fa-solid fa-qrcode text-5xl text-white opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2 text-gray-800" data-lang-key="p6-name">6. สั่งอาหารผ่าน QR Code</h4>
+                        <p class="text-gray-600 text-sm mb-4" data-lang-key="p6-desc">สแกนสั่งอาหารตามเลขโต๊ะ ข้อมูลส่งตรงถึงครัวผ่าน Apps Script และ Google Sheets</p>
+                        <div class="flex flex-wrap gap-2 text-purple-600 font-bold text-[10px]">
+                            <span class="bg-purple-50 px-2 py-1 rounded border border-purple-200 uppercase">UX / UI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition group border-t-4 border-slate-700">
+                    <div class="h-48 bg-slate-700 flex items-center justify-center relative">
+                        <i class="fa-solid fa-microchip text-5xl text-white opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2 text-gray-800" data-lang-key="p7-name">7. EA MQL5 Auto Trade</h4>
+                        <p class="text-gray-600 text-sm mb-4" data-lang-key="p7-desc">บอทเทรดอัตโนมัติสำหรับ MT5 ใช้กลยุทธ์ Multi-Indicator พร้อมระบบ Money Management</p>
+                        <div class="flex flex-wrap gap-2 text-slate-600 font-bold text-[10px]">
+                            <span class="bg-slate-50 px-2 py-1 rounded border border-slate-200 uppercase">MQL5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition group border-t-4 border-rose-500">
+                    <div class="h-48 bg-rose-500 flex items-center justify-center relative">
+                        <i class="fa-solid fa-chart-simple text-5xl text-white opacity-80"></i>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="font-bold text-xl mb-2 text-gray-800" data-lang-key="p8-name">8. Custom MT5 Indicator</h4>
+                        <p class="text-gray-600 text-sm mb-4" data-lang-key="p8-desc">เครื่องมือช่วยวิเคราะห์กราฟ คำนวณ Demand/Supply Zone และแจ้งเตือนผ่าน API</p>
+                        <div class="flex flex-wrap gap-2 text-rose-600 font-bold text-[10px]">
+                            <span class="bg-rose-50 px-2 py-1 rounded border border-rose-200 uppercase">Indicator</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-white text-center border-t border-gray-200">
+        <div class="mb-4">
+            <a href="#" class="mx-2 text-gray-400 hover:text-blue-600 transition"><i class="fa-brands fa-github text-2xl"></i></a>
+            <a href="#" class="mx-2 text-gray-400 hover:text-blue-600 transition"><i class="fa-brands fa-linkedin text-2xl"></i></a>
+            <a href="mailto:contact@example.com" class="mx-2 text-gray-400 hover:text-blue-600 transition"><i class="fa-solid fa-envelope text-2xl"></i></a>
+        </div>
+        <p class="text-gray-500 text-sm" data-lang-key="footer-text">© 2026 Developer Portfolio | Fintech & Automation Expert</p>
+    </footer>
+
+    <script>
+        const translations = {
+            'th': {
+                'title': 'Portfolio นายสัญชาติ อำพันทรพัย์ (รัน) | Developer',
+                'nav-about': 'เกี่ยวกับ',
+                'nav-skills': 'ทักษะ',
+                'nav-projects': 'ผลงาน',
+                'hero-title': 'สวัสดีครับ, ผมคือ <span class="text-blue-600">นาย สัญชาติ อำพันทรพัย์ (รัน)</span>',
+                'hero-subtitle': 'Full-Stack Developer เชี่ยวชาญการสร้างระบบ Web Application, Fintech Automation (MQL5) และ Workflow Automation',
+                'hero-btn-view': 'ดูผลงานทั้งหมด',
+                'hero-btn-resume': 'ดาวน์โหลด Resume',
+                'skills-title': 'ทักษะและความสามารถ',
+                'projects-title': 'ผลงานล่าสุด',
+                'p1-name': '1. ระบบบัญชี & Wealth Management',
+                'p1-desc': 'ระบบบริหารการเงิน บันทึกรายรับ-รายจ่าย สินทรัพย์ หนี้สิน พร้อมคำนวณกำไรขาดทุนและภาษี',
+                'p2-name': '2. ระบบจัดการการขายที่ดิน',
+                'p2-desc': 'จัดการฐานข้อมูลโครงการ ราคา และสถานะการขายแบบ Real-time พร้อม Dashboard สรุปผล',
+                'p3-name': '3. LINE OA Chatbot (n8n)',
+                'p3-desc': 'บอทไลน์จัดการคำถามพบบ่อยและรับออเดอร์ เชื่อมต่อกับ n8n และ Google Sheets แบบอัตโนมัติ',
+                'p4-name': '4. ระบบ POS ผ่านมือถือ',
+                'p4-desc': 'ระบบจุดขายบน Mobile Browser รองรับการตัดสต็อกสินค้าและออกบิลอย่างง่าย',
+                'p5-name': '5. n8n AI Video Automation',
+                'p5-desc': 'สร้าง Workflow อัตโนมัติ ดึงข่าวสารมาสร้างสคริปต์ AI และโพสต์คลิปลง Social Media',
+                'p6-name': '6. สั่งอาหารผ่าน QR Code',
+                'p6-desc': 'สแกนสั่งอาหารตามเลขโต๊ะ ข้อมูลส่งตรงถึงครัวผ่าน Apps Script และ Google Sheets',
+                'p7-name': '7. EA MQL5 Auto Trade',
+                'p7-desc': 'บอทเทรดอัตโนมัติสำหรับ MT5 ใช้กลยุทธ์ Multi-Indicator พร้อมระบบ Money Management',
+                'p8-name': '8. Custom MT5 Indicator',
+                'p8-desc': 'เครื่องมือช่วยวิเคราะห์กราฟ คำนวณ Demand/Supply Zone และแจ้งเตือนผ่าน API',
+                'footer-text': '© 2026 Developer Portfolio | Fintech & Automation Expert'
+            },
+            'en': {
+                'title': 'Portfolio Sanchat Ampansap (run) | Developer',
+                'nav-about': 'About',
+                'nav-skills': 'Skills',
+                'nav-projects': 'Projects',
+                'hero-title': "Hi, I'm <span class='text-blue-600'>Sanchat Ampansap (run)</span>",
+                'hero-subtitle': 'Full-Stack Developer specializing in Web Applications, Fintech Automation (MQL5), and Workflow Automation',
+                'hero-btn-view': 'View Projects',
+                'hero-btn-resume': 'Download Resume',
+                'skills-title': 'Skills & Expertise',
+                'projects-title': 'Latest Projects',
+                'p1-name': '1. Accounting & Wealth Management',
+                'p1-desc': 'Financial management system tracking income, expenses, assets, and liabilities with tax calculation.',
+                'p2-name': '2. Land Sales Management System',
+                'p2-desc': 'Manage project databases, pricing, and real-time sales status with a summary dashboard.',
+                'p3-name': '3. LINE OA Chatbot (n8n)',
+                'p3-desc': 'Automated LINE bot for FAQs and orders, integrated with n8n and Google Sheets.',
+                'p4-name': '4. Mobile POS System',
+                'p4-desc': 'Mobile browser-based point of sale system supporting inventory and simple invoicing.',
+                'p5-name': '5. n8n AI Video Automation',
+                'p5-desc': 'Automated workflow fetching news to generate AI scripts and posting clips to social media.',
+                'p6-name': '6. QR Code Ordering System',
+                'p6-desc': 'Scan to order by table number, sending data to the kitchen via Apps Script and Google Sheets.',
+                'p7-name': '7. EA MQL5 Auto Trade',
+                'p7-desc': 'Automated trading bot for MT5 using multi-indicator strategies and money management.',
+                'p8-name': '8. Custom MT5 Indicator',
+                'p8-desc': 'Chart analysis tools calculating Demand/Supply zones with API notifications.',
+                'footer-text': '© 2026 Developer Portfolio | Fintech & Automation Expert'
+            }
+        };
+
+        function setLanguage(lang) {
+            // Update active button state
+            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+            const activeBtn = document.getElementById(`btn-${lang}`);
+            if (activeBtn) activeBtn.classList.add('active');
+
+            // Update Page Title
+            if (translations[lang] && translations[lang]['title']) {
+                document.title = translations[lang]['title'];
+            }
+
+            // Update text content using data-lang-key
+            document.querySelectorAll('[data-lang-key]').forEach(element => {
+                const key = element.getAttribute('data-lang-key');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            // Set HTML lang attribute
+            document.documentElement.lang = lang;
+        }
+
+        // Initialize with default language on load
+        window.onload = function() {
+            setLanguage('th');
+        };
+    </script>
+
+</body>
+</html>
